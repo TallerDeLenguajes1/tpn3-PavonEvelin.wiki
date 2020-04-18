@@ -1,4 +1,4 @@
-# Trabajo Práctico N° 3
+- ### Punto 2
 
 **¿Qué es una wiki? ¿Para que suele usarse?**
 
